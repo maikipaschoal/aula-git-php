@@ -18,5 +18,8 @@
 
 # 
 
-# Depois abra `http://localhost:8000` no navegador.
+Depois abra `http://localhost:8000` no navegador.
+
+ por que o ficheiro .env não deve ir, guarda informações sensíveis como senhas ou chaves de acesso
+===
 
