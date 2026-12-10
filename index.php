@@ -1,3 +1,4 @@
 <?php
-echo "Nome: maiki - versao principal<br>";
-echo "Data: " . date("d/m/Y");
+echo "Nome: maiki<br>";
+echo "Data: " . date("d/m/Y") . "<br>";
+include 'rodape.php';
