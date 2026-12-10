@@ -1,3 +1,3 @@
 <?php
-echo "Nome: maiki<br>";
+echo "Nome: maiki - versao principal<br>";
 echo "Data: " . date("d/m/Y");
